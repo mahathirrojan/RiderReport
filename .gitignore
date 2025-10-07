@@ -1,0 +1,22 @@
+# dependencies
+node_modules
+.pnpm-store
+*.lock
+
+# build outputs
+dist
+.next
+out
+
+# env + DB files
+.env
+.env.local
+dev.db
+*.sqlite
+*.db
+
+# logs
+*.log
+
+# Prisma generated stuff (optional)
+apps/api/prisma/migrations
